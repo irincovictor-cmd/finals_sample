@@ -1,10 +1,13 @@
-# Finals Sample Files
+# RentEasy Sample Files
 
-Sample / reference files for the Web Systems finals project.
+> **Intended repository name:** `renteasy-sample`
+
+Sample / reference files related to the RentEasy web system finals project.
 
 Related main project:
 
-➡️ **[Finished__Final_webSystem__-2nd-yr-](https://github.com/irincovictor-cmd/Finished__Final_webSystem__-2nd-yr-)**
+➡️ **Main project:** `renteasy-web-system`  
+(Current repo name: `Finished__Final_webSystem__-2nd-yr-`)
 
 ---
 
